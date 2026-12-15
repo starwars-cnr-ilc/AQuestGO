@@ -1,11 +1,11 @@
 #!/bin/bash
 
-# dataset
+# Author: Franco Alberto Cardillo (francoalberto.cardillo@cnr.it)
+# Conference: INLG 2026
 
-# DATASET_PATH=./dataset/qgenllm-ds-seed-123-few-shots.parquet
-# DATASET_PATH=./dataset/qgenllm-ds-seed-234--10-few-shots.parquet
-# DATASET_PATH=./dataset/qgenllm-ds-seed-345--10-few-shots.parquet
-
+# The dataset differs both for the selection of the input axioms and for the selection of the few-shot examples.
+# The datasets are generated with the script generate-datasets.py.
+# They all contain 10 few-shot examples per axiom/question.
 DATASETS=(
   "./dataset/qgenllm-ds-seed-123--10-few-shots.parquet"
   "./dataset/qgenllm-ds-seed-234--10-few-shots.parquet"
@@ -19,6 +19,8 @@ DATASETS=(
   "./dataset/qgenllm-ds-seed-357--10-few-shots.parquet"
 )
 
+
+# UNCOMMENT the models you want to run.
 MODELS=(
   #"meta-llama/Llama-3.1-8B-Instruct"
   #"mistralai/Mistral-7B-Instruct-v0.3"
@@ -42,7 +44,7 @@ K_EXAMPLES="10 6 3 2 1 0"
 # output folder
 OUT_FLD=./out-2026
 
-# dev flag
+# dev flag, set to 1 for development mode (runs only a few examples), set to 0 for full run
 DEV_FLAG=0
 
 # device
@@ -59,7 +61,7 @@ SEED=13131231
 
 
 sanitize() {
-  # keep it simple: replace / and spaces; drop other problematic chars if you want
+  # keep it simple: replace / and spaces; 
   echo "$1" | tr '/ ' '__'
 }
 

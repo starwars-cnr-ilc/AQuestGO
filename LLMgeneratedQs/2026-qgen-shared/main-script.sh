@@ -1,7 +1,12 @@
 #!/bin/bash
 
-# dataset
 
+# Author: Franco Alberto Cardillo (francoalberto.cardillo@cnr.it)
+# Conference: INLG 2026
+
+# WARNING: old code - see main-script-batch.sh for the new and current version
+
+# dataset
 # DATASET_PATH=./dataset/qgenllm-ds-seed-123-few-shots.parquet
 # DATASET_PATH=./dataset/qgenllm-ds-seed-234--10-few-shots.parquet
 DATASET_PATH=./dataset/qgenllm-ds-seed-345--10-few-shots.parquet

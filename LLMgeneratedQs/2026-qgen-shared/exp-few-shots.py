@@ -61,7 +61,7 @@ def build_simple_prompt(row, sys_p, n_exs, model_id):
     return prompt
 
 models_with_roles = ["meta-llama/Llama-3.1-8B-Instruct", 
-                    "hugging-quants/Meta-Llama-3.1-70B-Instruct-GPTQ-INT4"
+                    "hugging-quants/Meta-Llama-3.1-70B-Instruct-GPTQ-INT4",
                         "mistralai/Mistral-7B-Instruct-v0.3", 
                      "Qwen/Qwen2.5-7B-Instruct", 
                      "Qwen/Qwen2.5-32B-Instruct",
